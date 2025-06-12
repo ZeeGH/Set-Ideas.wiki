@@ -12,7 +12,7 @@
 
 ***
 
-# Achievements: Progression - Candy Land | 4 Achievements - 20 Points
+# Achievements: Candy Land | 4 Achievements - 20 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -44,7 +44,7 @@ _In Candy Land, visit all characters._
 
 ***
 
-# Achievements: Progression - Chutes & Ladders | 4 Achievements - 18 Points
+# Achievements: Chutes & Ladders | 4 Achievements - 18 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -76,7 +76,7 @@ _In Chutes & Ladders, use 3 slides in a single session._
 
 ***
 
-# Achievements: Progression - Memory Game | 6 Achievements - 27 Points
+# Achievements: Memory Game | 6 Achievements - 27 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
