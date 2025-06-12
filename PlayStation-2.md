@@ -6,3 +6,5 @@
 |:--|:--|:--|:--|
 |![](https://media.retroachievements.org/Images/100123.png)|Disney Princess: Enchanted Journey|[WIP](???)|[23968](https://retroachievements.org/game/23968)
 |![](https://media.retroachievements.org/Images/087525.png)|Dora the Explorer: Dora Saves the Crystal Kingdom|[WIP](???)|[25061](https://retroachievements.org/game/25061)
+|![](https://media.retroachievements.org/Images/062699.png)|Nicktoons Unite!|[WIP](???)|[20705](https://retroachievements.org/game/20705)
+|![](https://media.retroachievements.org/Images/100874.png)|The Grim Adventures of Billy & Mandy|[WIP](???)|[21460](https://retroachievements.org/game/21460)
