@@ -20,7 +20,7 @@
 ***
 |Icon|Game|Set Idea|RA Page|
 |:--|:--|:--|:--|
-|![](https://media.retroachievements.org/Images/071506.png)|SpongeBob SquarePants: SuperSponge|[WIP](???)|[5501](https://retroachievements.org/game/5501)
+|![](https://media.retroachievements.org/Images/071506.png)|SpongeBob SquarePants: SuperSponge|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Revision-%E2%80%90-SpongeBob-SquarePants:-SuperSponge-%7C-Game-Boy-Advance)|[5501](https://retroachievements.org/game/5501)
 
 # Homebrew & Prototypes
 
