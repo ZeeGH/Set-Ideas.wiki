@@ -17,22 +17,16 @@
 * Nintendo 3DS
 * Virtual Boy
 
-***
-
 # **Sony**
 
 * PlayStation
 * PlayStation 2
 * PlayStation Portable
 
-***
-
 # **PC**
 
 * Windows
 * Adobe Flash
-
-***
 
 # **Atari**
 
@@ -40,8 +34,6 @@
 * Atari 5200
 * Atari 7800
 * Atari Jaguar
-
-***
 
 # **Sega**
 
@@ -51,8 +43,6 @@
 * Sega CD
 * Saturn
 * Dreamcast
-
-***
 
 # **Misc.**
 
