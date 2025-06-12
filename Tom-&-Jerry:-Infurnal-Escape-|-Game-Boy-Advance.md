@@ -1,7 +1,7 @@
 ![](https://media.retroachievements.org/Images/076821.png)
 
 - Set Idea by: [ZeeRA](https://retroachievements.org/user/ZeeRA)
-- Game Page: https://retroachievements.org/game/0000
+- Game Page: https://retroachievements.org/game/9498
 
 # 1) Synopsis
 
