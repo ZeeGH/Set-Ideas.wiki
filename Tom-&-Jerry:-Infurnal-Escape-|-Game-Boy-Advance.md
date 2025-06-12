@@ -13,7 +13,7 @@
 
 ***
 
-# Achievements: Progression - Progression | 9 Achievements - 40 Points
+# Achievements: Progression | 9 Achievements - 40 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -80,7 +80,7 @@ _Finish the Infurnal Confrontation and complete the game._
 
 ***
 
-# Achievements: Progression - Collectables | 8 Achievements - 26 Points
+# Achievements: Collectables | 8 Achievements - 26 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -140,7 +140,7 @@ _In level 4 of Kitties in the Castle, free all 10 cats._
 
 ***
 
-# Achievements: Progression - Challenges | 4 Achievements - 30 Points
+# Achievements: Challenges | 4 Achievements - 30 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -172,7 +172,7 @@ _Finish the Infurnal Confrontation and achive 100% completion._
 
 ***
 
-# Achievements: Progression - Extra | 1 Achievements - 4 Points
+# Achievements: Extra | 1 Achievements - 4 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
