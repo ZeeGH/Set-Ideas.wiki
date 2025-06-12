@@ -1,5 +1,3 @@
-![](blob:https://i.imgur.com/ulTn6Ui.png)
-
 List of Set Ideas
 
 |Game|Set Idea|RA Page|
