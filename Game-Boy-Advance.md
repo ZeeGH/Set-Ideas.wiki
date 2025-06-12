@@ -27,4 +27,4 @@
 ***
 |Icon|Game|Set Idea|RA Page|
 |:--|:--|:--|:--|
-|![](https://media.retroachievements.org/Images/000001.png)|SpongeBob SquarePants: SuperSponge |[WIP](???)|No Page
+|![](https://media.retroachievements.org/Images/000001.png)|SpongeBob SquarePants: SuperSponge |[Full](https://github.com/ZeeGH/Set-Ideas/wiki/SpongeBob-SquarePants:-SuperSponge-%7C-Game-Boy-Advance)|No Page
