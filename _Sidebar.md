@@ -47,4 +47,5 @@
 
 # **Misc.**
 
-* WIP Set Ideas
+* Apple II
+* DOS
