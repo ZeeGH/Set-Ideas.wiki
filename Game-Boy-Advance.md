@@ -12,7 +12,7 @@
 |![](https://media.retroachievements.org/Images/098044.png)|Foster's Home for Imaginary Friends|[WIP](???)|[7336](https://retroachievements.org/game/7336)
 |![](https://media.retroachievements.org/Images/095050.png)|Garfield: The Search for Pooky|[WIP](???)|[6971](https://retroachievements.org/game/6971)
 |![](https://media.retroachievements.org/Images/097029.png)|Nicktoons: Attack of the Toybots|[WIP](???)|[6637](https://retroachievements.org/game/6637)
-|![](https://media.retroachievements.org/Images/081842.png)|Nicktoons Unite!|[WIP](???)|[6609](https://retroachievements.org/game/6609)
+|![](https://media.retroachievements.org/Images/081842.png)|Nicktoons Unite!|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Nicktoons-Unite-%7C-Game-Boy-Advance)|[6609](https://retroachievements.org/game/6609)
 |![](https://media.retroachievements.org/Images/093180.png)|Tom & Jerry: Infurnal Escape|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Tom-&-Jerry:-Infurnal-Escape-%7C-Game-Boy-Advance)|[9498](https://retroachievements.org/game/9498)
 
 # Revision
