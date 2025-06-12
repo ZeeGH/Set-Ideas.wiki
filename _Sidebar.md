@@ -2,7 +2,7 @@
 
 ***
 
-**Nintendo**
+# **Nintendo**
 
 * Game Boy
 * Game Boy Color
@@ -19,7 +19,7 @@
 
 ***
 
-**Sony**
+# **Sony**
 
 * PlayStation
 * PlayStation 2
@@ -27,14 +27,14 @@
 
 ***
 
-**PC**
+# **PC**
 
 * Windows
 * Adobe Flash
 
 ***
 
-**Atari**
+# **Atari**
 
 * Atari 2600
 * Atari 5200
@@ -43,7 +43,7 @@
 
 ***
 
-**Sega**
+# **Sega**
 
 * Genesis / Mega Drive
 * Game Gear
@@ -54,6 +54,6 @@
 
 ***
 
-**Misc.**
+# **Misc.**
 
 * WIP Set Ideas
