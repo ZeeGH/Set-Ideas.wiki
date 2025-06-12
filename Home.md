@@ -23,7 +23,7 @@ Directories to certain platforms:
 * [Nintendo Wii](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-Wii)
 * [Nintendo DS](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DS)
 * [Nintendo DSi](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DSi)
-* Nintendo 3DS
+* [Nintendo 3DS](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-3DS)
 * Virtual Boy
 
 **Sony**
