@@ -11,7 +11,7 @@
 * NES / Famicom
 * SNES / Super Famicom
 * [Nintendo 64](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-64)
-* GameCube
+* [GameCube](https://github.com/ZeeGH/Set-Ideas/wiki/GameCube)
 * [Nintendo Wii](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-Wii)
 * [Nintendo DS](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DS)
 * [Nintendo DSi](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DSi)
@@ -21,8 +21,8 @@
 # **Sony**
 
 * PlayStation
-* PlayStation 2
-* PlayStation Portable
+* [PlayStation 2](https://github.com/ZeeGH/Set-Ideas/wiki/PlayStation-2)
+* [PlayStation Portable](https://github.com/ZeeGH/Set-Ideas/wiki/PlayStation-Portable)
 
 # **PC**
 
