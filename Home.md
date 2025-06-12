@@ -18,7 +18,7 @@ Directories to certain platforms:
 * Nintendo 64
 * GameCube
 * Nintendo Wii
-* Nintendo DS
+* [Nintendo DS](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DS)
 * Nintendo DSi
 * Nintendo 3DS
 * Virtual Boy
