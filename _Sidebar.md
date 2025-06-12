@@ -1,5 +1,5 @@
 # [Home Page](https://github.com/ZeeGH/Set-Ideas/wiki)
-![](https://camo.githubusercontent.com/7e673315b6f3e3baa830bd1ddf8701b76dcb451a5493c03a3120ca0fd067833b/68747470733a2f2f692e696d6775722e636f6d2f6177435538325a2e706e67)
+![](https://i.imgur.com/yk8v2zj.png)
 
 ***
 
