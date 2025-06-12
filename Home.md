@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/awCU82Z.png)
 
-Welcome to the [ZeeRA](https://retroachievements.org/user/ZeeRA)'s Set Ideas wiki!
+Welcome to the [ZeeRA's](https://retroachievements.org/user/ZeeRA) Set Ideas wiki!
 
 Here is where you can find achievement set ideas made by me!
 
