@@ -9,3 +9,4 @@
 |![](https://media.retroachievements.org/Images/084431.png)|Made Man: Confessions of the Family Blood|[WIP](???)|[25958](https://retroachievements.org/game/25958)
 |![](https://media.retroachievements.org/Images/062699.png)|Nicktoons Unite!|[WIP](???)|[20705](https://retroachievements.org/game/20705)
 |![](https://media.retroachievements.org/Images/100874.png)|The Grim Adventures of Billy & Mandy|[WIP](???)|[21460](https://retroachievements.org/game/21460)
+|![](https://media.retroachievements.org/Images/063554.png)|El Tigre: The Adventures of Manny Rivera|[WIP](???)|[20711](https://retroachievements.org/game/20711)
