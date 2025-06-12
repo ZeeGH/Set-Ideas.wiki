@@ -15,8 +15,6 @@
 
 # Achievements: Progression | 6 Achievements - 60 Points
 
-***
-
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
@@ -67,42 +65,42 @@ _Finish all 4 Levels in 1850 AD._
 
 <big><pre>
 ??? (5)
-_In 1000000 BC, Defeat the boss without taking damage._
+_In 1000000 BC, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
 ??? (5)
-_In 4000 BC, Defeat the boss without taking damage._
+_In 4000 BC, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
 ??? (5)
-_In 50 AD, Defeat the boss without taking damage._
+_In 50 AD, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
 ??? (5)
-_In 1000 AD, Defeat the boss without taking damage._
+_In 1000 AD, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
 ??? (5)
-_In 1400 AD, Defeat the boss without taking damage._
+_In 1400 AD, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
 ??? (5)
-_In 1850 AD, Defeat the boss without taking damage._
+_In 1850 AD, defeat the boss without taking damage._
 </pre></big>
 
 ***
@@ -113,14 +111,14 @@ _In 1850 AD, Defeat the boss without taking damage._
 
 <big><pre>
 ??? (3)
-_Fill your Drum percentage to 100%._
+_Fill your drum percentage to 100%._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
 ??? (3)
-_Fill your Paper Plane percentage to 100%._
+_Fill your paper plane percentage to 100%._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
