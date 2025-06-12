@@ -18,42 +18,42 @@
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (10)
+**??? (10)**
 _Finish all 4 levels in 1000000 BC._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (10)
+**??? (10)**
 _Finish all 4 Levels in 4000 BC._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (10)
+**??? (10)**
 _Finish all 4 Levels in 50 AD._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (10)
+**??? (10)**
 _Finish all 4 Levels in 1000 AD._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (10)
+**??? (10)**
 _Finish all 4 Levels in 1400 AD._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (10)
+**??? (10)**
 _Finish all 4 Levels in 1850 AD._
 </pre></big>
 
@@ -64,42 +64,42 @@ _Finish all 4 Levels in 1850 AD._
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (5)
+**??? (5)**
 _In 1000000 BC, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (5)
+**??? (5)**
 _In 4000 BC, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (5)
+**??? (5)**
 _In 50 AD, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (5)
+**??? (5)**
 _In 1000 AD, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (5)
+**??? (5)**
 _In 1400 AD, defeat the boss without taking damage._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (5)
+**??? (5)**
 _In 1850 AD, defeat the boss without taking damage._
 </pre></big>
 
@@ -110,27 +110,27 @@ _In 1850 AD, defeat the boss without taking damage._
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (3)
+**??? (3)**
 _Fill your drum percentage to 100%._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (3)
+**??? (3)**
 _Fill your paper plane percentage to 100%._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (5)
+**??? (5)**
 _Obtain a score of 100,000._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/JNaZGEO.png">
 
 <big><pre>
-??? (10)
+**??? (10)**
 _Obtain a score of 300,000._
 </pre></big>
