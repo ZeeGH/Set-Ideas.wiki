@@ -1,5 +1,5 @@
 # [Home Page](https://github.com/ZeeGH/Set-Ideas/wiki)
-![](https://i.imgur.com/yk8v2zj.png)
+![](https://i.imgur.com/yD04PcY.png)
 
 ***
 
