@@ -8,7 +8,7 @@
 |----------------------------------------|----------------------|
 | Number of Achievements                 | 14 Achievements      |
 | Number of Points                       | 66 Points            |
-| Number of missable achievements        | 1 Missables          |
+| Number of missable achievements        | 0 Missables          |
 
 ***
 
@@ -17,7 +17,7 @@
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
 <big><pre>
-**The Land of Dreams (3) (Missable)**
+**The Land of Dreams (3)**
 _Win a game of Candy Land with 3 CPUs._
 </pre></big>
 
