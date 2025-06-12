@@ -5,7 +5,7 @@
 # **Nintendo**
 
 * Game Boy
-* Game Boy Color
+* [Game Boy Color](https://github.com/ZeeGH/Set-Ideas/wiki/Game-Boy-Color)
 * Game Boy Advance
 * NES / Famicom
 * SNES / Super Famicom
