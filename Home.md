@@ -19,7 +19,7 @@ Directories to certain platforms:
 * GameCube
 * Nintendo Wii
 * [Nintendo DS](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DS)
-* Nintendo DSi
+* [Nintendo DSi](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DSi)
 * Nintendo 3DS
 * Virtual Boy
 
