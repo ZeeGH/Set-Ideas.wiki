@@ -10,7 +10,7 @@
 * Game Boy Advance
 * NES / Famicom
 * SNES / Super Famicom
-* Nintendo 64
+* [Nintendo 64](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-64)
 * GameCube
 * Nintendo Wii
 * [Nintendo DS](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DS)
