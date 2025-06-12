@@ -52,4 +52,5 @@ Directories to certain platforms:
 
 **Misc.**
 
-* WIP Set Ideas
+* Apple II
+* DOS
