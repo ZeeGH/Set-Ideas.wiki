@@ -7,12 +7,12 @@
 
 * Game Boy
 * [Game Boy Color](https://github.com/ZeeGH/Set-Ideas/wiki/Game-Boy-Color)
-* Game Boy Advance
+* [Game Boy Advance](https://github.com/ZeeGH/Set-Ideas/wiki/Game-Boy-Advance)
 * NES / Famicom
 * SNES / Super Famicom
 * [Nintendo 64](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-64)
 * GameCube
-* Nintendo Wii
+* [Nintendo Wii](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-Wii)
 * [Nintendo DS](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DS)
 * [Nintendo DSi](https://github.com/ZeeGH/Set-Ideas/wiki/Nintendo-DSi)
 * Nintendo 3DS
