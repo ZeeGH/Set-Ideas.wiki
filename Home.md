@@ -2,7 +2,10 @@
 
 Welcome to the [ZeeRA's](https://retroachievements.org/user/ZeeRA) Set Ideas wiki!
 
-Here is where you can find achievement set ideas made by me! Shoot me a message on my RA profile if you want your ideas shared or want to add onto set ideas!
+Here is where you can find achievement set ideas made by me! Shoot me a message on my RA profile if:
+
+* You want a set plan to be made for a game!
+* Add to one of the current set plans!
 
 ***
 
