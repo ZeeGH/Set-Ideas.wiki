@@ -15,8 +15,6 @@
 
 # Achievements: Progression | 4 Achievements - 9 Points
 
-***
-
 <img align="left" width="72" height="72" src="https://i.imgur.com/J9irb4x.png">
 
 <big><pre>
