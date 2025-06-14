@@ -1,4 +1,4 @@
-![](https://media.retroachievements.org/Images/00000.png)
+![](https://media.retroachievements.org/Images/113415.png)
 - Set Idea by: [ZeeRA](https://retroachievements.org/user/ZeeRA)
 - Game Page: https://retroachievements.org/game/6609
 
