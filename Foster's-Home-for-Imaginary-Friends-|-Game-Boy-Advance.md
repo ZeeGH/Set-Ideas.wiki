@@ -7,7 +7,7 @@
 | Info                                   | Total                |
 |----------------------------------------|----------------------|
 | Number of Achievements                 | 20 Achievements      |
-| Number of Points                       | 79 Points            |
+| Number of Points                       | 84 Points            |
 | Number of missable achievements        | 0 Missables          |
 
 ***
@@ -98,7 +98,7 @@ _Finish the Battle of Brothers episode without taking damage._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
 <big><pre>
-**The Bully Gets Bullied (5) (Missable)**
+**The Bully Gets Bullied (10) (Missable)**
 _Finish the Seeing Red episode without taking damage._
 </pre></big>
 
