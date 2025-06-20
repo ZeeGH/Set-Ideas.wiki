@@ -12,7 +12,7 @@
 
 ***
 
-# Achievements: Progression - Progression | 6 Achievements - 32 Points
+# Achievements: Progression | 6 Achievements - 32 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -58,7 +58,7 @@ _Defeat the final Boss and complete the game._
 
 ***
 
-# Achievements: Progression - Deathless Partners | 6 Achievements - 75 Points
+# Achievements: Deathless Partners | 6 Achievements - 75 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -104,7 +104,7 @@ _Defeat the Final Boss while playing as SpongeBob SquarePants and without lettin
 
 ***
 
-# Achievements: Progression - Stars | 5 Achievements - 25 Points
+# Achievements: Stars | 5 Achievements - 25 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -143,7 +143,7 @@ _In Space Station, collect all 7 Stars._
 
 ***
 
-# Achievements: Progression - A++ Rankings | 5 Achievements - 50 Points
+# Achievements: A++ Rankings | 5 Achievements - 50 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -182,7 +182,7 @@ _In Space Station, get all A++ Rankings on all Stages._
 
 ***
 
-# Achievements: Progression - Partner Combos | 5 Achievements - 10 Points
+# Achievements: Partner Combos | 5 Achievements - 10 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -221,7 +221,7 @@ _Do a Partner combo with Zim and Traloc._
 
 ***
 
-# Achievements: Progression - Extra | 3 Achievements - 53 Points
+# Achievements: Extra | 3 Achievements - 53 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
