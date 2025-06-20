@@ -12,7 +12,7 @@
 
 ***
 
-# Achievements: Progression - Progression | 6 Achievements - 22 Points
+# Achievements: Progression | 6 Achievements - 22 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -58,7 +58,7 @@ _Complete all 3 levels in the Nutty Forest._
 
 ***
 
-# Achievements: Progression - Gem Collector | 7 Achievements - 40 Points
+# Achievements: Gem Collector | 7 Achievements - 40 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -111,7 +111,7 @@ _Finish the game with all 540 Gems collected._
 
 ***
 
-# Achievements: Progression - Item Collecting | 6 Achievements - 12 Points
+# Achievements: Item Collecting | 6 Achievements - 12 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -157,7 +157,7 @@ _Collect the Shield._
 
 ***
 
-# Achievements: Progression - Extra | 2 Achievements - 2 Points
+# Achievements: Extra | 2 Achievements - 2 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
