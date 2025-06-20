@@ -7,7 +7,7 @@
 |:--|:--|:--|:--|
 |![](https://media.retroachievements.org/Images/087692.png)|3 Game Pack!: Candy Land, Chutes and Ladders, Original Memory Game|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/3-Game-Pack!:-Candy-Land,-Chutes-and-Ladders,-Original-Memory-Game-%7C-Game-Boy-Advance)|[11792](https://retroachievements.org/game/11792)
 |![](https://media.retroachievements.org/Images/099117.png)|Care Bears: The Care Quest|[WIP](???)|[7303](https://retroachievements.org/game/7303)
-|![](https://i.imgur.com/UsMxVCA.png)|Dora the Explorer: Super Spies|[WIP](???)|[12787](https://retroachievements.org/game/12787)
+|![](https://i.imgur.com/UsMxVCA.png)|Dora the Explorer: Super Spies|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Dora-the-Explorer:-Super-Spies-%7C-Game-Boy-Advance)|[12787](https://retroachievements.org/game/12787)
 |![](https://i.imgur.com/iTiHV47.png)|Dora the Explorer: Super Star Adventures|[WIP](???)|[12788](https://retroachievements.org/game/12788)
 |![](https://media.retroachievements.org/Images/098044.png)|Foster's Home for Imaginary Friends|[WIP](???)|[7336](https://retroachievements.org/game/7336)
 |![](https://media.retroachievements.org/Images/095050.png)|Garfield: The Search for Pooky|[WIP](???)|[6971](https://retroachievements.org/game/6971)
