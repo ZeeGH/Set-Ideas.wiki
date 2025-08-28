@@ -13,7 +13,6 @@
 |![](https://media.retroachievements.org/Images/010705.png)|Hey Arnold!: The Movie|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Hey-Arnold!:-The-Movie-%7C-Game-Boy-Advance)|[9360](https://retroachievements.org/game/9360)
 |![](https://media.retroachievements.org/Images/078486.png)|M&M's Break 'Em|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/M&M's-Break-'Em-%7C-Game-Boy-Advance)|[12916](https://retroachievements.org/game/12916)
 |![](https://media.retroachievements.org/Images/097029.png)|Nicktoons: Attack of the Toybots|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Nicktoons:-Attack-of-the-Toybots-%7C-Game-Boy-Advance)|[6637](https://retroachievements.org/game/6637)
-|![](https://media.retroachievements.org/Images/081842.png)|Nicktoons Unite!|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Nicktoons-Unite-%7C-Game-Boy-Advance)|[6609](https://retroachievements.org/game/6609)
 |![](https://media.retroachievements.org/Images/093180.png)|Tom & Jerry: Infurnal Escape|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Tom-&-Jerry:-Infurnal-Escape-%7C-Game-Boy-Advance)|[9498](https://retroachievements.org/game/9498)
 
 # Revision
