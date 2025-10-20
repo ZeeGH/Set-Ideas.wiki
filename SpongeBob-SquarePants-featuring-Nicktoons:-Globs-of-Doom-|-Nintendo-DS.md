@@ -234,7 +234,7 @@ _Obtain all the Cheat Codes._
 
 <big><pre>
 **??? (1)**
-_Weal all the Funny alternate costumes._
+_Wear all the Funny alternate costumes._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
