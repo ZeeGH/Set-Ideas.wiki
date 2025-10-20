@@ -24,13 +24,6 @@ _Win a game of Candy Land with 3 CPUs._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
 <big><pre>
-**A Long Journey (10)**
-_Win a game of Chutes & Ladders without using any slides or ladders._
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
-
-<big><pre>
 **Over the Rainbow (3)**
 _In Candy Land, use 3 Shortcuts in a single session._
 </pre></big>
