@@ -46,3 +46,7 @@
 * Sega CD
 * Saturn
 * Dreamcast
+
+# **Misc.**
+
+* Arcade
