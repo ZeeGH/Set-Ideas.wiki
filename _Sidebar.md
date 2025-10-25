@@ -30,6 +30,7 @@
 * Adobe Flash
 * Apple II
 * DOS
+* Amstrad CPC
 
 # **Atari**
 
