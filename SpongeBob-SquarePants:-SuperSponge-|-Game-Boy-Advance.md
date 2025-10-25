@@ -158,7 +158,7 @@ _Complete all possible parts of Glove World._
 
 # Achievements: Progression - Challenges | 13 Achievements - 21 Points
 
-<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1431565654518923304/122_5_1.png">
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1431565654518923304/122_5_1.png?ex=68fde0e9&is=68fc8f69&hm=9fdaa1dcb05ec93f2c7ee739a29cb1f98802e922d98c86f307df9295e0207c8e&">
 
 <big><pre>
 **I NEED IT! (1)**
@@ -200,7 +200,7 @@ _In the seventh section of the Caves, climb back up the caves after reaching Pat
 _In the second section of the Blue Caves, choose your fate incorrectly_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1431565673376518154/122_5_2.png?ex=68fde0ed&is=68fc8f6d&hm=56f8d075068ec36f9c3d159f38c40bde7ab2b60e4b67a87a9c51d0c517567d44&">
 
 <big><pre>
 **A Day with SpongeBob SquarePants (3)**
