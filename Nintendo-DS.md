@@ -10,4 +10,4 @@
 |![](https://media.retroachievements.org/Images/000001.png)|Sesame Street Ready, Set, Grover!|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Sesame-Street:-Ready,-Set,-Grover!-%7C-Nintendo-DS)|[18303](https://retroachievements.org/game/18303)
 |![](https://media.retroachievements.org/Images/113586.png)|SpongeBob SquarePants featuring Nicktoons: Globs of Doom|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/SpongeBob-SquarePants-featuring-Nicktoons:-Globs-of-Doom-%7C-Nintendo-DS)|[27284](https://retroachievements.org/game/27284)
 |![](https://media.retroachievements.org/Images/099413.png)|The Penguins of Madagascar|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/The-Penguins-of-Madagascar-%7C-Nintendo-DS)|[26185](https://retroachievements.org/game/26185)
-|![](https://media.retroachievements.org/Images/114305.png)|Purr Pals|[Full](???)|[26185](https://retroachievements.org/game/26185)
+|![](https://media.retroachievements.org/Images/114305.png)|Purr Pals|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Purr-Pals-%7C-Nintendo-DS)|[26185](https://retroachievements.org/game/26185)
