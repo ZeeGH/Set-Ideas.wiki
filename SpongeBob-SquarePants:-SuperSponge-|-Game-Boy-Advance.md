@@ -12,7 +12,7 @@
 
 ***
 
-# Achievements: Progression | 20 Achievements - 52 Points
+# Achievements: Progression - Progression | 20 Achievements - 52 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -156,13 +156,27 @@ _Complete all possible parts of Glove World._
 
 ***
 
-# Achievements: Challenges | 7 Achievements - 15 Points
+# Achievements: Progression - Challenges | 13 Achievements - 21 Points
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
+**I NEED IT! (1)**
+_In the second section of Sandy's Treedome, enter all 5 water buckets_
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
 <big><pre>
 **Bringing It Around Town (2)**
 _In the third section of the Caves, land safely on the third floating block._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
+**One Little Slip (1)**
+_In the first section of Rock Bottom, gamble with your life yet again_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
@@ -182,6 +196,13 @@ _In the seventh section of the Caves, climb back up the caves after reaching Pat
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
 <big><pre>
+**Oh, Hi Mrs. Puff! (1)**
+_In the second section of the Blue Caves, choose your fate incorrectly_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
 **A Day with SpongeBob SquarePants (3)**
 _In the fifth section of the Underworld, reach Patrick starting at the bottom of the level_
 </pre></big>
@@ -196,6 +217,20 @@ _In the fifth section of Inside of a Whale, reach the furthest platform then col
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
 <big><pre>
+**I'm Sending Ye to Davy Jones' Locker! (1)**
+_In sixth section of the Flying Dutchman's Graveyard, stand on a platform within a platform_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
+**It'll Only Be One Second (1)**
+_In the first section of Rock Bottom, try to get a bus but fail because it doesn't exist_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
 **Mario is Missing (2)**
 _In the first section of the Engine Room, reach a platform within a pipe_
 </pre></big>
@@ -205,6 +240,13 @@ _In the first section of the Engine Room, reach a platform within a pipe_
 <big><pre>
 **F.U.N (2)**
 _In the third section of the Engine Room, reach the red block on the right then collect Patrick_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
+**Trapped in the Glove (1)**
+_In the first section of Glove World, try to cheat the system by walking to the left_
 </pre></big>
 
 ***
