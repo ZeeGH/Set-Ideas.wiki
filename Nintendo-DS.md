@@ -11,5 +11,7 @@
 
 ***
 
+|Icon|Game|Set Idea|RA Page|
+|:--|:--|:--|:--|
 |![](https://media.retroachievements.org/Images/088037.png)|Michael Jackson: The Experience|[WIP](???)|[22156](https://retroachievements.org/game/22156)
 |![](https://media.retroachievements.org/Images/109963.png)|MySims: Racing|[WIP](???)|[17319](https://retroachievements.org/game/17319)
