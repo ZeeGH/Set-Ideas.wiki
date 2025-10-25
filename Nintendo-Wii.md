@@ -3,4 +3,4 @@
 ***
 |Icon|Game|Set Idea|RA Page|
 |:--|:--|:--|:--|
-|![](https://i.imgur.com/R0pFukv.png)|SpongeBob SquigglePants|[WIP](???)|**No Page**
+|![](https://media.retroachievements.org/Images/117895.png)|SpongeBob SquigglePants|[Full](???)|[11792](https://retroachievements.org/game/11792)
