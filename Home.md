@@ -13,7 +13,7 @@ Directories to certain platforms:
 
 **Nintendo**
 
-* Game Boy
+* [Game Boy](https://github.com/ZeeGH/Set-Ideas/wiki/Game-Boy)
 * [Game Boy Color](https://github.com/ZeeGH/Set-Ideas/wiki/Game-Boy-Color)
 * [Game Boy Advance](https://github.com/ZeeGH/Set-Ideas/wiki/Game-Boy-Advance)
 * NES / Famicom
