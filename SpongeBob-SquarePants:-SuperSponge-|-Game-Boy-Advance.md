@@ -158,7 +158,7 @@ _Complete all possible parts of Glove World._
 
 # Achievements: Progression - Challenges | 13 Achievements - 21 Points
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1431565654518923304/122_5_1.png">
 
 <big><pre>
 **I NEED IT! (1)**
