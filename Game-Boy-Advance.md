@@ -14,7 +14,6 @@
 |![](https://media.retroachievements.org/Images/097029.png)|Nicktoons: Attack of the Toybots|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Nicktoons:-Attack-of-the-Toybots-%7C-Game-Boy-Advance)|[6637](https://retroachievements.org/game/6637)
 |![](https://media.retroachievements.org/Images/093180.png)|Tom & Jerry: Infurnal Escape|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Tom-&-Jerry:-Infurnal-Escape-%7C-Game-Boy-Advance)|[9498](https://retroachievements.org/game/9498)
 
-***
 
 |Icon|Game|Set Idea|RA Page|
 |:--|:--|:--|:--|
