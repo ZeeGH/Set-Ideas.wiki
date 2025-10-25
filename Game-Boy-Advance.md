@@ -13,10 +13,6 @@
 |![](https://media.retroachievements.org/Images/078486.png)|M&M's Break 'Em|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/M&M's-Break-'Em-%7C-Game-Boy-Advance)|[12916](https://retroachievements.org/game/12916)
 |![](https://media.retroachievements.org/Images/097029.png)|Nicktoons: Attack of the Toybots|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Nicktoons:-Attack-of-the-Toybots-%7C-Game-Boy-Advance)|[6637](https://retroachievements.org/game/6637)
 |![](https://media.retroachievements.org/Images/093180.png)|Tom & Jerry: Infurnal Escape|[Full](https://github.com/ZeeGH/Set-Ideas/wiki/Tom-&-Jerry:-Infurnal-Escape-%7C-Game-Boy-Advance)|[9498](https://retroachievements.org/game/9498)
-
-
-|Icon|Game|Set Idea|RA Page|
-|:--|:--|:--|:--|
 |![](https://media.retroachievements.org/Images/099117.png)|Care Bears: The Care Quest|[WIP](https://github.com/ZeeGH/Set-Ideas/wiki/Care-Bears:-The-Care-Quest-%7C-Game-Boy-Advance)|[7303](https://retroachievements.org/game/7303)
 
 # Revision
