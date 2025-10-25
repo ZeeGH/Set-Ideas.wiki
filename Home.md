@@ -36,6 +36,9 @@ Directories to certain platforms:
 
 * Windows
 * Adobe Flash
+* Apple II
+* DOS
+* Amstrad CPC
 
 **Atari**
 
@@ -55,5 +58,4 @@ Directories to certain platforms:
 
 **Misc.**
 
-* Apple II
-* DOS
+* Arcade
