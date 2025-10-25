@@ -28,6 +28,8 @@
 
 * Windows
 * Adobe Flash
+* Apple II
+* DOS
 
 # **Atari**
 
@@ -44,8 +46,3 @@
 * Sega CD
 * Saturn
 * Dreamcast
-
-# **Misc.**
-
-* Apple II
-* DOS
