@@ -35,7 +35,7 @@ Directories to certain platforms:
 **PC**
 
 * Windows
-* Adobe Flash
+* [Adobe Flash](https://github.com/ZeeGH/Set-Ideas/wiki/Flash)
 * Apple II
 * DOS
 * Amstrad CPC
