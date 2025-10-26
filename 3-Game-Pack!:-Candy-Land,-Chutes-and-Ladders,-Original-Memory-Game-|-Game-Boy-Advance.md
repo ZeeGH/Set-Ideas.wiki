@@ -6,8 +6,8 @@
 
 | Info                                   | Total                |
 |----------------------------------------|----------------------|
-| Number of Achievements                 | 14 Achievements      |
-| Number of Points                       | 66 Points            |
+| Number of Achievements                 | 13 Achievements      |
+| Number of Points                       | 55 Points            |
 | Number of missable achievements        | 0 Missables          |
 
 ***
