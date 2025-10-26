@@ -12,7 +12,7 @@
 
 ***
 
-# Achievements: Candy Land | 4 Achievements - 20 Points
+# Achievements: Candy Land | 3 Achievements - 10 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
