@@ -6,8 +6,8 @@
 
 | Info                                   | Total                |
 |----------------------------------------|----------------------|
-| Number of Achievements                 | 12 Achievements      |
-| Number of Points                       | 77 Points            |
+| Number of Achievements                 | 14 Achievements      |
+| Number of Points                       | 90 Points            |
 | Number of missable achievements        | 0 Missables          |
 
 ***
@@ -83,7 +83,7 @@ _Complete Levels 16-20 with the Bonus score._
 <big><pre>
 **??? (5)**
 _Complete Levels 1-5 without failing._
-</pre></big>
+</pre></big>ccc
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
@@ -107,3 +107,19 @@ _Complete Levels 16-20 without failing._
 </pre></big>
 
 ***
+
+# Achievements: Extra | 2 Achievements - 13 Points
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
+**??? (3)**
+_Shoot all your limbs out of the cannon once._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
+
+<big><pre>
+**??? (10)**
+_Gain a Score of 25,000 points._
+</pre></big>
