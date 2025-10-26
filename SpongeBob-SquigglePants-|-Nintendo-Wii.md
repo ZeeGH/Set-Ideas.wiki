@@ -118,7 +118,7 @@ _Clear 35 Rounds of Hyper Remix and get the Gold Medal!_
 
 ***
 
-# Achievements: Gold Medals No Losses | 8 Achievements - 95 Points
+# Achievements: Gold Medals - No Losses | 8 Achievements - 95 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
