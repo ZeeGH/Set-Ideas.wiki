@@ -6,13 +6,13 @@
 
 | Info                                   | Total                |
 |----------------------------------------|----------------------|
-| Number of Achievements                 | 2 Achievements       |
-| Number of Points                       | 10 Points            |
+| Number of Achievements                 | 12 Achievements      |
+| Number of Points                       | 105 Points           |
 | Number of missable achievements        | 0 Missables          |
 
 ***
 
-# Achievements: Progression | 2 Achievements - 10 Points
+# Achievements: Progression | 4 Achievements - 25 Points
 
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436924880531619951/New_Project_86_1.png?ex=69116014&is=69100e94&hm=3e1afd899d3064d2deb48829d48c4adecbdb3a8afe344681334ea5c57b5ee9a0&">
 
@@ -26,4 +26,78 @@ _Complete World A._
 <big><pre>
 **Keep it Steady (5)**
 _Complete World B._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Touch of Talent (5)**
+_Complete World C._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Art of Balance (10)**
+_Complete World D._
+</pre></big>
+
+# Achievements: 100% | 4 Achievements - 40 Points
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Steady Now (10)**
+_Complete all levels in World A._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Keep That Pose (10)**
+_Complete all levels in World B._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Spectacular Form (10)**
+_Complete all levels in World C._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Master of Balance (10)**
+_Complete all levels in World D._
+</pre></big>
+
+# Achievements: Challenges | 4 Achievements - 40 Points
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Blocked By Perfection (10)**
+_Complete all World A challenge levels in a row without failing._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Museum Masterpiece (10)**
+_Complete all World B challenge levels in a row without failing._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Former Failure (10)**
+_Complete all World C challenge levels in a row without failing._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
+
+<big><pre>
+**Perfect Posture (10)**
+_Complete all World D challenge levels in a row without failing._
 </pre></big>
