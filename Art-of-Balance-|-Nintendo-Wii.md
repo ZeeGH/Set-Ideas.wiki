@@ -21,7 +21,7 @@
 _Complete World A._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436924880871489637/New_Project_86_2.png?ex=69116014&is=69100e94&hm=2672d07eeb8a33ff82543e1d4331504b8b0fdbd0a2ff898b48806fe5838b986d&">
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436925686391505007/New_Project_86_2.png?ex=691160d4&is=69100f54&hm=4cfeddf9d7b52492c66afc967b6a5a721dad94ff4fa2649e6e39828e223e0b91&">
 
 <big><pre>
 **Keep it Steady (5)**
