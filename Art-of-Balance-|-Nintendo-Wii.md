@@ -6,13 +6,13 @@
 
 | Info                                   | Total                |
 |----------------------------------------|----------------------|
-| Number of Achievements                 | 0 Achievements       |
-| Number of Points                       | 0 Points             |
+| Number of Achievements                 | 2 Achievements       |
+| Number of Points                       | 10 Points            |
 | Number of missable achievements        | 0 Missables          |
 
 ***
 
-# Achievements: Progression | 10 Achievements - 115 Points
+# Achievements: Progression | 2 Achievements - 10 Points
 
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436924880531619951/New_Project_86_1.png?ex=69116014&is=69100e94&hm=3e1afd899d3064d2deb48829d48c4adecbdb3a8afe344681334ea5c57b5ee9a0&">
 
