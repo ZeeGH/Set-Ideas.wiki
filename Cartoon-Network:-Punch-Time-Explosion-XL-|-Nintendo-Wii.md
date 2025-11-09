@@ -14,7 +14,7 @@
 
 # Achievements: Progression | 1 Achievements - 10 Points
 
-<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1417374783590371439/1436863214083379270/New_Project_1.png">
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436870983259652096/1.png?ex=69112de2&is=690fdc62&hm=ef5af5ff6994cbdfd3b07835a3e2aad288371b38666523c9e402ec78fe954e00&">
 
 <big><pre>
 **You Take Everything That Seems Like Fun! (10)**
