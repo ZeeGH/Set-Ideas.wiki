@@ -17,14 +17,14 @@
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436870983259652096/1.png?ex=69112de2&is=690fdc62&hm=ef5af5ff6994cbdfd3b07835a3e2aad288371b38666523c9e402ec78fe954e00&">
 
 <big><pre>
-**You Take Everything That Seems Like Fun! (10)**
+**WAZZAM!! The Shows Have Merged! (10)**
 _Finish the episode of Chowder in story mode._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436871989758529596/2.png?ex=69112ed2&is=690fdd52&hm=10060bb1534e97902ed70214f593580d656d96814fef4b6ec5d23e43ff166f19&">
 
 <big><pre>
-**Alien Isolation (10)**
+**Omnitrix Isolation (10)**
 _Finish the episode of Ben 10 in story mode._
 </pre></big>
 
@@ -80,6 +80,15 @@ _Finish the episode of Samurai Jack in story mode._
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436880393553838131/10.png?ex=691136a5&is=690fe525&hm=8fde8718f58a03ff828b09196a32864efda509b4bbdbeaebf521510a6b9e9bd7&">
 
 <big><pre>
-**Double Feature (25)**
+**Special Premiere (25)**
 _Save the shows from the mayhem and continue binge watching your favorite childhood shows._
+</pre></big>
+
+# Achievements: Challenges | 1 Achievements - 50 Points
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*Double Feature (50)*
+_Save the shows from the mayhem on screen in Hard Mode._
 </pre></big>
