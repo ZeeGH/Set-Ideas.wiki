@@ -28,7 +28,7 @@ _Clear the tutorial stage._
 _Complete a challenge for the first time._
 </pre></big>
 
-# Achievements: Unlocks | 7 Achievements - 55 Points
+# Achievements: Unlocks | 7 Achievements - 60 Points
 
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69116222&is=691010a2&hm=4899c9718749ba88bb307963327122a21dc8767823596f14ea8ca701cd2ff027&">
 
