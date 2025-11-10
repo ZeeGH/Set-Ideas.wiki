@@ -92,3 +92,63 @@ _Save the shows from the mayhem and continue binge watching your favorite childh
 *Double Feature (50)*
 _Save the shows from the mayhem on screen in Hard Mode._
 </pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*??? (10)*
+_On, Story mode, defeat Dark Chowder on Hard without losing a stock._
+</pre></big>
+
+# Achievements: Arcade | 1 Achievements - 50 Points
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*All-Star Brawl (5)*
+_Clear Arcade mode on any difficulty to unlock the Bios_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*All-Star Brawl (5)*
+_Clear Arcade mode on any difficulty to unlock the Bios_
+</pre></big>
+
+# Achievements: Store | 1 Achievements - 50 Points
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*Everybody Do the Monkey With Me! (25)*
+_Purchase all characters in the store._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*Everybody Do the Monkey With Me! (25)*
+_Purchase all TV Clips in the store._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*Coming Up Next Is... (10)*
+_Purchase all Levels in the store._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*I Wanna Be Famous (10)*
+_Purchase all alternate costumes in the store._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
+
+<big><pre>
+*Ultimate Realities (50)*
+_Purchase everything in the store._
+</pre></big>
