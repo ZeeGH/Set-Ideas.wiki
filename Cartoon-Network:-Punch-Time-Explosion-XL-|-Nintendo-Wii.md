@@ -59,7 +59,7 @@ _Finish the episode of Foster's Home for Imaginary Friends in story mode._
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436880392291483718/7.png?ex=691136a5&is=690fe525&hm=ea28f4b2a75c19633b318afc3917b4324b379364c536cb445425f759f9de041c&">
 
 <big><pre>
-**Boy Genius (10)**
+**Science Can Never Abandon Me! (10)**
 _Finish the episode of Dexter's Laboratory in story mode._
 </pre></big>
 
