@@ -84,7 +84,7 @@ _Finish the episode of Samurai Jack in story mode._
 _Save the shows from the mayhem and continue binge watching your favorite childhood shows._
 </pre></big>
 
-# Achievements: Challenges | 1 Achievements - 50 Points
+# Achievements: Challenges | 2 Achievements - 60 Points
 
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
 
@@ -97,10 +97,10 @@ _Save the shows from the mayhem on screen in Hard Mode._
 
 <big><pre>
 *??? (10)*
-_On, Story mode, defeat Dark Chowder on Hard without losing a stock._
+_On Story mode, defeat Dark Chowder on Hard without losing a stock._
 </pre></big>
 
-# Achievements: Arcade | 1 Achievements - 50 Points
+# Achievements: Arcade | 1 Achievements - 5 Points
 
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
 
@@ -109,14 +109,7 @@ _On, Story mode, defeat Dark Chowder on Hard without losing a stock._
 _Clear Arcade mode on any difficulty to unlock the Bios_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
-
-<big><pre>
-*All-Star Brawl (5)*
-_Clear Arcade mode on any difficulty to unlock the Bios_
-</pre></big>
-
-# Achievements: Store | 1 Achievements - 50 Points
+# Achievements: Store | 5 Achievements - 120 Points
 
 <img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1436927087364673606/123.png?ex=69135c62&is=69120ae2&hm=bcad570a2ce0afeb3e5d7641da1a80c2587d6d6be438286b66ad91ac91e66d32&">
 
