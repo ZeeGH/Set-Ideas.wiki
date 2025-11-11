@@ -125,7 +125,7 @@ _Complete all World A challenge levels in a row without failing._
 _Complete all World B challenge levels in a row without failing._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1437528705135153223/11.png?ex=6913926f&is=691240ef&hm=f32af86fb780f8534233807a1f98fdddf08d3b5c35a3fdd8275715cd91ad00be&">
+<img align="left" width="72" height="72" src="https://cdn.discordapp.com/attachments/1303519757609467936/1437528705135153223/11.png?ex=6914e3ef&is=6913926f&hm=271c3ab8ff72c9d75a82b409fdc47ef6084d0e11664dee24d4dd0cb113e679b5&">
 
 <big><pre>
 **Former Failure (10)**
