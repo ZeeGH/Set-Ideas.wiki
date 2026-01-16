@@ -12,7 +12,7 @@
 
 ***
 
-# Achievements: Progression - Progression | 20 Achievements - 52 Points
+# Achievements: Progression | 20 Achievements - 52 Points
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/00000.png">
 
